@@ -1,0 +1,54 @@
+canonical_identifier: bkk:krp/KR3eg016/jc/v1
+canonical_location: https://kanripo.org/bkk/KR3eg016/jc/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 溫熱論箋正
+  identifiers:
+    krp: KR3eg016
+  tags:
+    kr-categories: KR3eg
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3eg016.xml
+  edition:
+    short: jc
+assets:
+  parts:
+  - {seq: 0, filename: KR3eg016_000-jc.yaml, hash: 'sha256:467d6a96de671f9c9fe733aae2f2831a4e94b42777428ceef98e807cf1ebb53e'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3eg016_000-jc.markers.yaml, hash: 'sha256:1d37d972a63437b5040c240dcca8de5bee933817fe40b6f7d622f3b6f8ea79ff'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3eg016_jc_000-d2.h1s1
+    span:
+    - front
+    - 0
+    - 498
+  label: 序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eg016_jc_000-d3.h1s1
+    span:
+    - front
+    - 498
+    - 2062
+  label: 序例
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eg016_jc_000-d4.h1s1
+    span:
+    - body
+    - 0
+    - 16456
+  label: 正文
+  type: section
+  level: 1
+hash: sha256:1f1177b9a735be085f0d9a01bb9f94fc9733a30e172451144e9afdeaa46fda76

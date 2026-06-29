@@ -1,0 +1,57 @@
+canonical_identifier: bkk:krp/KR3eg016/v1
+canonical_location: https://kanripo.org/bkk/KR3eg016/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 溫熱論箋正
+  identifiers:
+    krp: KR3eg016
+  tags:
+    kr-categories: KR3eg
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3eg016.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR3eg016_000.yaml, hash: 'sha256:002ecef310663d463d51ccc52c72b969e6627bd8027bdbaa8e933894a35dc83d'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3eg016_000.markers.yaml, hash: 'sha256:f8c0b265e98403c85c78d24d53ae62912aa5440ef61375bc172a0ad6d860eb83'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3eg016_jc_000-d2.h1s1
+    span:
+    - front
+    - 0
+    - 498
+  label: 序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eg016_jc_000-d3.h1s1
+    span:
+    - front
+    - 498
+    - 2062
+  label: 序例
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eg016_jc_000-d4.h1s1
+    span:
+    - body
+    - 0
+    - 16456
+  label: 正文
+  type: section
+  level: 1
+hash: sha256:f1dd05bc3049845595a030963f6cd5adac3e60a4eb917972563fbc8c11f33228
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
